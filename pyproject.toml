@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "anisotropic_tmm"
+version = "1.0.1"
+description = "1D transfer matrix photonic framework"
+authors = [{name = "Bartosz Janaszek"}]
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "numpy",
+    "scipy",
+    "matplotlib"
+]
